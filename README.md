@@ -7,7 +7,7 @@ This repository contains a portfolio of my work from the Cambridge PACE x Fourth
 
 Over several months, I developed end-to-end solutions to real-world challenges using supervised learning, unsupervised clustering, natural language processing, anomaly detection, and time series forecasting.
 
-This portfolio presents some of the  the core projects completed during the programme, with each section outlining the business context, analytical approach, and key learnings to demonstrate both technical execution and clear, data-driven communication.
+This portfolio presents some of the core projects completed during the programme, with each section outlining the business context, analytical approach, and key learnings to demonstrate both technical execution and clear, data-driven communication.
 
 Projects
 
