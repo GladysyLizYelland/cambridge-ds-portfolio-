@@ -34,7 +34,7 @@ This project gave me practical experience in unsupervised learning, outlier dete
 
 Key Learnings: Anomaly detection, Unsupervised modeling, One-class SVM, Isolation Forest, PCA, Z-score scaling, Feature-based, multivariate outlier detection
 
-View Project
+##### View Project
 
 📄 View Report (PDF)
 💻 View Code on GitHub
