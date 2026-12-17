@@ -3,11 +3,11 @@
 
 ## Cambridge Project Portfolio
 
-This repository contains a portfolio of my work from the Cambridge PACE x FourthRev Data Science Career Accelerator. Coming from a background in software engineering, I took this course to bridge the knowledge gap needed to transition into an AI-driven data science role—building practical skills across statistics, machine learning, and AI applications. 
+This repository brings together projects from my work on the Cambridge PACE x FourthRev Data Science Career Accelerator. 
+Coming from a software engineering background, I joined the programme to build hands-on skills in statistics, machine learning and AI, and to learn to apply them to
+real-world Dara problems.
 
-Over several months, I developed end-to-end solutions to real-world challenges using supervised learning, unsupervised clustering, natural language processing, anomaly detection, and time series forecasting.
-
-This portfolio presents some of the core projects completed during the programme, with each section outlining the business context, analytical approach, and key learnings to demonstrate both technical execution and clear, data-driven communication.
+Over the past few months, I have been working through end -to-end projects covering using supervised learning, unsupervised clustering, natural language processing, anomaly detection, and time series forecasting -- focusing on clean code, clear analysis, and key points from each project.
 
 Projects
 
