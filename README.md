@@ -5,9 +5,9 @@
 
 This repository brings together projects from my work on the Cambridge PACE x FourthRev Data Science Career Accelerator. 
 Coming from a software engineering background, I joined the programme to build hands-on skills in statistics, machine learning and AI, and to learn to apply them to
-real-world Dara problems.
+real-world Data problems.
 
-Over the past few months, I have been working through end -to-end projects covering using supervised learning, unsupervised clustering, natural language processing, anomaly detection, and time series forecasting -- focusing on clean code, clear analysis, and key points from each project.
+Over the past few months, I have been working through end -to-end projects covering supervised learning, unsupervised clustering, natural language processing, anomaly detection, and time series forecasting -- focusing on clean code, clear analysis, and key points from each project.
 
 ### Projects
 
