@@ -36,5 +36,5 @@ Key Learnings: Anomaly detection, Unsupervised modeling, One-class SVM, Isolatio
 
 ##### View Project
 
-📄 View Report (PDF)
-- [💻 View Code on GitHub] (https://github.com/GladysyLizYelland/anomaly_detection_svm_if_ship_engine/blob/main/notebooks/anomaly_detection_with_machine_learning..ipynb)
+- 📄 View Report (PDF)
+- [💻 View Code on GitHub](https://github.com/GladysyLizYelland/anomaly_detection_svm_if_ship_engine/blob/main/notebooks/anomaly_detection_with_machine_learning.ipynb)
